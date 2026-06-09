@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u804A\u5929\u5BA44.1\\ChatServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98C863B3-13B2-4EE0-9C2D-E1553C521110}|..\\ChatClient\\ChatClient.csproj|f:\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u804A\u5929\u5BA44.1\\chatclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C863B3-13B2-4EE0-9C2D-E1553C521110}|..\\ChatClient\\ChatClient.csproj|f:\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u804A\u5929\u5BA44.1\\chatclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "F:\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u804A\u5929\u5BA44.1\\ChatClient\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\ChatClient\\Form1.cs",
+              "ToolTip": "F:\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u804A\u5929\u5BA44.1\\ChatClient\\Form1.cs",
+              "RelativeToolTip": "..\\ChatClient\\Form1.cs",
+              "ViewState": "AgIAAI4BAAAAAAAAAAAYwBkCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T06:26:04.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "F:\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u804A\u5929\u5BA44.1\\ChatClient\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\ChatClient\\Form1.cs",
+              "ToolTip": "F:\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u804A\u5929\u5BA44.1\\ChatClient\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\ChatClient\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T06:25:56.338Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

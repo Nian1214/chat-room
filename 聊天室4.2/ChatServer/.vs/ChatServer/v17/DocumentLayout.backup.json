@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98C863B3-13B2-4EE0-9C2D-E1553C521110}|..\\ChatClient\\ChatClient.csproj|d:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\chatclient\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C863B3-13B2-4EE0-9C2D-E1553C521110}|..\\ChatClient\\ChatClient.csproj|d:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\chatclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B22F1F-6AAC-4C68-A99D-C98392BDB300}|ChatServer.csproj|D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatServer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B22F1F-6AAC-4C68-A99D-C98392BDB300}|ChatServer.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98C863B3-13B2-4EE0-9C2D-E1553C521110}|..\\ChatClient\\ChatClient.csproj|d:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\chatclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA42.0\\\u804A\u5929\u5BA42.0\\ChatClient\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42B22F1F-6AAC-4C68-A99D-C98392BDB300}|ChatServer.csproj|D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatServer\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42B22F1F-6AAC-4C68-A99D-C98392BDB300}|ChatServer.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|d:\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\chatclient\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatClient\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "..\\ChatClient\\Form1.Designer.cs",
+              "ToolTip": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatClient\\Form1.Designer.cs",
+              "RelativeToolTip": "..\\ChatClient\\Form1.Designer.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwCkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T09:46:21.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatClient\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\ChatClient\\Form1.cs",
+              "ToolTip": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatClient\\Form1.cs",
+              "RelativeToolTip": "..\\ChatClient\\Form1.cs",
+              "ViewState": "AgIAAJUBAAAAAAAAAAAUwKQBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T09:42:02.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatClient\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\ChatClient\\Form1.cs",
+              "ToolTip": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatClient\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\ChatClient\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T09:41:59.614Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA42.0\\\u804A\u5929\u5BA42.0\\ChatClient\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\\u804A\u5929\u5BA42.0\\\u804A\u5929\u5BA42.0\\ChatClient\\Form1.Designer.cs",
+              "ToolTip": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA42.0\\\u804A\u5929\u5BA42.0\\ChatClient\\Form1.Designer.cs",
+              "RelativeToolTip": "..\\..\\..\\\u804A\u5929\u5BA42.0\\\u804A\u5929\u5BA42.0\\ChatClient\\Form1.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAvwCUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T10:49:02.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.Designer.cs",
+              "ToolTip": "D:\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.Designer.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.Designer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T02:03:27.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatServer\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatServer\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAowGgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T01:58:19.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatServer\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "D:\\\u5927\u4E09\u4E0B\\\u8BA1\u7B97\u673A\u7F51\u7EDC\\\u4E09\u7EA7\u9879\u76EE\\\u804A\u5929\u5BA44.2\\\u804A\u5929\u5BA44.2\\ChatServer\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswFIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T02:03:59.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.cs",
+              "ToolTip": "D:\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T01:50:50.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.cs",
+              "ToolTip": "D:\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\2026\u6625\\\u8BA1\u7B97\u673A\u7F51\u7EDC\u539F\u7406\\\u4E09\u7EA7\u9879\u76EE\\ChatClient\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T01:47:31.034Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
